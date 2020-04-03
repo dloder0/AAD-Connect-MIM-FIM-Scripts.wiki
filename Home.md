@@ -1,1 +1,3 @@
-Welcome to the AAD-Connect-MIM-FIM-Scripts wiki!
+Welcome to my collection of AADC, MIM and FIM scripts.
+
+
