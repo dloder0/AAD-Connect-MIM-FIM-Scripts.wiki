@@ -3,3 +3,5 @@ The AADConnect Synchronization Rules Editor makes it easy to export the current 
 Including a copy of the Connector exports provides a method to include the Connector name as part of the rule name.  This is ideal for multi-forest scenarios where rule names alone are not unique.
 
 You can still obtain WinDiff from [https://www.microsoft.com/en-us/download/details.aspx?id=15326](https://www.microsoft.com/en-us/download/details.aspx?id=15326)
+
+Download script from [https://github.com/dloder0/AAD-Connect-MIM-FIM-Scripts/blob/master/Write-ExportedRulesToFolder.ps1](https://github.com/dloder0/AAD-Connect-MIM-FIM-Scripts/blob/master/Write-ExportedRulesToFolder.ps1)
